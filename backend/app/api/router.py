@@ -1,0 +1,22 @@
+from fastapi import APIRouter
+
+from app.api.routes.chat import router as chat_router
+from app.api.routes.health import router as health_router
+from app.api.routes.memories import router as memories_router
+
+from app.api.routes.projects import router as projects_router
+from app.api.routes.workspace import router as workspace_router
+from app.api.routes.project_context import router as project_context_router
+
+
+api_router = APIRouter()
+
+
+api_router.include_router(health_router)
+api_router.include_router(memories_router)
+api_router.include_router(chat_router)
+api_router.include_router(projects_router)
+api_router.include_router(workspace_router)
+api_router.include_router(
+    project_context_router
+)

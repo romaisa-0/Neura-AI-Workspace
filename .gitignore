@@ -1,0 +1,64 @@
+# ==============================
+# NEURA - Git Ignore
+# ==============================
+
+# Secrets / Environment Variables
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+backend/.venv/
+backend/venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Frontend Dependencies / Build
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+
+# Local Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# ChromaDB / Vector Store
+chroma_data/
+chroma_db/
+chromadb/
+backend/chroma_data/
+backend/chroma_db/
+
+# Runtime / Upload Files
+uploads/
+backend/uploads/
+temp/
+tmp/
+
+# Logs
+logs/
+*.log
+*npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
